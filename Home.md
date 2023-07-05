@@ -18,11 +18,11 @@ It is an app to keep track of user's health. In this app user can
 ## Important Links
 * [UML Diagram](https://github.com/mahjabinsultana/CardiacRecorder/wiki/UML-Diagram)
 * [UI Mockup](https://github.com/mahjabinsultana/CardiacRecorder/wiki/UI-Mockup)
-* [Storyboard](https://github.com/mahjabinsultana)
 
 ## Final Project Video
-* 
+* [App Demonstration](https://youtube.com/shorts/YWyOB7A-Qz0)
 ## Testing Videos( UI test, Unit test)
-* 
-* 
+* [Splash Screen, Login, Signup UI test](https://youtu.be/jca4wD5754o)
+* [MainActivity UI test](https://youtu.be/LJWDckbi6yc)
+* [Unit Test](https://youtu.be/uIRlUpQ6jic)
 
