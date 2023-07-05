@@ -16,8 +16,8 @@ It is an app to keep track of user's health. In this app user can
 * see unusual records highlighted. 
 
 ## Important Links
-* [UML Diagram](https://github.com/mahjabinsultana)
-* [UI Mockup](https://github.com/mahjabinsultana)
+* [UML Diagram](https://github.com/mahjabinsultana/CardiacRecorder/wiki/UML-Diagram)
+* [UI Mockup](https://github.com/mahjabinsultana/CardiacRecorder/wiki/UI-Mockup)
 * [Storyboard](https://github.com/mahjabinsultana)
 
 ## Final Project Video
